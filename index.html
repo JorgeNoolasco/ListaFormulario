@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Cadastro de Clientes</h1>
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome"><br><br>
+
+        <label for="email">Email: <span class="obrigatorio" style="color: red;">*</span></label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone"><br><br>
+
+        <label for="senha">Senha: <span class="obrigatorio" style="color: red;">*</span></label>
+        <input type="password" id="senha" name="senha"><br><br>
+
+        <button id="cadastrar" onclick="cadastrar()">Cadastrar</button>
+
+        <p id="mensagem"></p>
+    </div>
+
+
+    <div class="Atividade-2">
+
+        <h1>Atividade 2</h1>
+
+        <label for="numero1">Número 1:</label>
+        <input type="number" id="num1" name="numero1"><br><br>
+        <label for="numero2">Número 2:</label>
+        <input type="number" id="num2" name="numero2"><br><br>
+        <button id="somar" onclick="somar()">Somar</button>
+
+        <p id="resultado"></p>
+
+    </div>
+    <!-- Exercício 3 -->
+    <div class="Atividade-3">
+        <h1>Exercício 3 - Área do Retângulo</h1>
+
+        <label>Base <span class="obrigatorio">*</span></label>
+        <input type="number" id="baseRet">
+
+        <label>Altura <span class="obrigatorio">*</span></label>
+        <input type="number" id="alturaRet">
+
+        <button id="btnArea" onclick="calcularArea()">Calcular</button>
+
+        <p id="msgArea"></p>
+    </div>
+
+    <!-- Exercício 4 -->
+    <div class="Atividade-4">
+        <h1>Exercício 4 - Total da Compra</h1>
+
+        <label>Produto</label>
+        <input type="text" id="produto">
+
+        <label>Quantidade <span class="obrigatorio">*</span></label>
+        <input type="number" id="quantidade">
+
+        <label>Preço Unitário <span class="obrigatorio">*</span></label>
+        <input type="number" id="preco">
+
+        <button onclick="totalCompra()">Calcular</button>
+
+        <p id="msgCompra"></p>
+    </div>
+
+    <!-- Exercício 5 -->
+    <div class="Atividade-5">
+        <h1>Exercício 5 - Cadastro de Participante</h1>
+
+        <label>Nome</label>
+        <input type="text" id="nomePart">
+
+        <label>Cidade</label>
+        <input type="text" id="cidade">
+
+        <label>E-mail <span class="obrigatorio">*</span></label>
+        <input type="email" id="emailPart">
+
+        <button id="btnInscrever" onclick="inscrever()">Inscrever</button>
+
+        <p id="msgPart"></p>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

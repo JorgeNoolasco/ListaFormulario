@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #1f4d7a;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+    width: 100%;
+    max-width: 360px;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #c1c8d3;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+button {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #1f73b7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #155a94;
+}
+
+.obrigatorio {
+    color: red;
+}
+
+
+#mensagem {
+    margin-top: 18px;
+    font-size: 1rem;
+}
+
+
+body {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+div.Atividade-2 {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+input[type="number"] {
+    width: 100%;
+    max-width: 360px;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #c1c8d3;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+#resultado {
+    margin-top: 8px;
+    font-weight: bold;
+    color: #1f4d7a;
+}
+
+.Atividade-3,
+.Atividade-4,
+.Atividade-5 {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
